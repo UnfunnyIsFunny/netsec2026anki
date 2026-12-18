@@ -1,3 +1,1 @@
-# netsec2026anki
-# netsec2026anki
-# netsec2026anki
+# NetSec HS26 Anki
